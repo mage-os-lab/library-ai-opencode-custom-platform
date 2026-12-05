@@ -15,10 +15,10 @@ jobs:
       matrix: ${{ steps.supported.outputs.matrix }}
     steps:
       - uses: actions/checkout@v4
-      - uses: graycoreio/github-actions-magento2/supported-version@v8.9.0
+      - uses: graycoreio/github-actions-magento2/supported-version@v9.3.0
         id: supported
         with:
-          project: mage-os
+          project: ecosystem
 
   # The reusable workflow below has no static-analysis job, so this runs one. It installs the
   # module standalone rather than inside a Magento project, because phpstan only needs the
